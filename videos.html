@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videos & Tutorials | LuxeGlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-head">
+    <div class="container">
+      <span class="eyebrow">Video Hub</span>
+      <h1>Tutorials & Reviews</h1>
+      <p style="color:var(--muted);margin-top:10px">Step-by-step looks and honest product reviews</p>
+    </div>
+  </div>
+
+  <main class="container" style="padding:48px 0">
+    <div class="video-grid" id="videoGrid"></div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script>
+    renderLayout("videos.html");
+
+    const grid = document.getElementById("videoGrid");
+    grid.innerHTML = VIDEOS.map(v => {
+      const products = v.productIds.map(productById);
+      const thumb = v.src
+        ? `<video src="${v.src}" controls preload="metadata"></video>`
+        : `<div class="reel-fallback" style="height:100%">▶ ${v.duration}</div>`;
+      return `
+      <div class="video-card">
+        <div class="thumb">${thumb}</div>
+        <div class="vbody">
+          <h3>${v.title}</h3>
+          <p>${v.desc}</p>
+          <p style="font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--rose-gold)">Products used</p>
+          <ul style="list-style:none;margin-bottom:14px;font-size:.92rem">
+            ${products.map(p => `<li>• <a href="product.html?id=${p.id}" style="color:var(--plum)">${p.name}</a> — ${fmt(p.price)}</li>`).join("")}
+          </ul>
+          <a class="btn btn-primary" style="width:100%" href="shop.html?ids=${v.productIds.join(",")}">Shop This Look</a>
+        </div>
+      </div>`;
+    }).join("");
+  </script>
+</body>
+</html>

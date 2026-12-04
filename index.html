@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxeGlow | Luxury Makeup & Beauty</title>
+  <meta name="description" content="Shop luxury makeup, skincare and tutorials at LuxeGlow.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">New Season Collection</span>
+          <h1>Glow that feels <em>luxurious</em>, every single day.</h1>
+          <p>Premium lipsticks, foundations, palettes and skincare, chosen by makeup artists and loved by thousands of customers across Pakistan.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-primary">Shop Now</a>
+            <a href="videos.html" class="btn btn-outline">Watch Tutorials</a>
+          </div>
+        </div>
+        <img class="hero-img" src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1000" alt="Model wearing a soft rose-gold makeup look">
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <span class="eyebrow section-title" style="display:block">Shop by Category</span>
+        <h2 class="section-title">Find your perfect look</h2>
+        <p class="section-sub">Face, eyes, lips, nails, brushes and skincare</p>
+        <div class="categories">
+          <a href="shop.html?cat=Face" class="cat-card"><div class="cat-icon">✨</div><h4>Face</h4></a>
+          <a href="shop.html?cat=Eyes" class="cat-card"><div class="cat-icon">👁</div><h4>Eyes</h4></a>
+          <a href="shop.html?cat=Lips" class="cat-card"><div class="cat-icon">💄</div><h4>Lips</h4></a>
+          <a href="shop.html?cat=Nails" class="cat-card"><div class="cat-icon">💅</div><h4>Nails</h4></a>
+          <a href="shop.html?cat=Brushes" class="cat-card"><div class="cat-icon">🖌</div><h4>Brushes</h4></a>
+          <a href="shop.html?cat=Skincare" class="cat-card"><div class="cat-icon">🌿</div><h4>Skincare</h4></a>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: var(--white);">
+      <div class="container">
+        <span class="eyebrow" style="display:block;text-align:center">Shoppable Reels</span>
+        <h2 class="section-title">Shop the look</h2>
+        <p class="section-sub">Tap "Buy Now" to get every product you see in the video</p>
+        <div class="reels" id="reelGrid"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <span class="eyebrow" style="display:block;text-align:center">Trending</span>
+        <h2 class="section-title">Bestsellers</h2>
+        <p class="section-sub">Our most loved products this month</p>
+        <div class="grid" id="bestGrid"></div>
+      </div>
+    </section>
+
+    <section style="background: var(--blush);">
+      <div class="container">
+        <span class="eyebrow" style="display:block;text-align:center">Curated Deals</span>
+        <h2 class="section-title">Make it a kit</h2>
+        <p class="section-sub">Save more with our bundles</p>
+        <div class="bundles" id="bundleGrid"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <span class="eyebrow" style="display:block;text-align:center">Real Results</span>
+        <h2 class="section-title">See the difference</h2>
+        <p class="section-sub">Drag the slider to compare before and after</p>
+        <div class="ba-slider" id="homeBA">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=900" alt="Skin before using the serum">
+          <img class="ba-after" src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900" alt="Skin after using the serum">
+          <span class="ba-label before">Before</span>
+          <span class="ba-label after">After</span>
+          <div class="ba-handle"></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: var(--champagne);">
+      <div class="container">
+        <h2 class="section-title">Loved by our customers</h2>
+        <p class="section-sub">Real reviews from real shoppers</p>
+        <div class="reviews" id="reviewGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/home.js"></script>
+  <script>
+    renderLayout("index.html");
+  </script>
+</body>
+</html>

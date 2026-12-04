@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product | LuxeGlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="product-detail" id="detail">
+      <p style="padding:40px 0">Loading product…</p>
+    </div>
+
+    <section class="ba-section" id="baSection" style="display:none">
+      <h2 class="section-title">Before & After</h2>
+      <p class="section-sub">Drag to compare the results</p>
+      <div class="ba-slider" id="productBA">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=900" alt="Before">
+        <img class="ba-after" src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900" alt="After">
+        <span class="ba-label before">Before</span>
+        <span class="ba-label after">After</span>
+        <div class="ba-handle"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/product.js"></script>
+  <script>
+    renderLayout("shop.html");
+  </script>
+</body>
+</html>
